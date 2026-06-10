@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
+  <title>Porsche 718 Boxster illustration</title>
+  <defs>
+    <linearGradient id="bg718" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="0.55" stop-color="#273449"/>
+      <stop offset="1" stop-color="#0b0f17"/>
+    </linearGradient>
+    <linearGradient id="body718" x1="0" x2="1">
+      <stop offset="0" stop-color="#dfe7f0"/>
+      <stop offset="0.48" stop-color="#f8fbff"/>
+      <stop offset="1" stop-color="#9ca8b5"/>
+    </linearGradient>
+    <radialGradient id="lamp718" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fff7d6"/>
+      <stop offset="1" stop-color="#f3b548"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg718)"/>
+  <path d="M0 502C190 460 342 445 512 461c218 21 335 15 688-68v282H0z" fill="#05070b" opacity=".72"/>
+  <path d="M135 476c116-43 256-64 420-64h176c130 0 237 18 322 54l30 62H112z" fill="#111827"/>
+  <path d="M224 414c86-65 168-93 281-97l216-6c106-2 192 32 264 92l-66 58H282z" fill="url(#body718)"/>
+  <path d="M431 326c70-37 175-50 290-39 52 5 94 22 126 51l35 32-544 13c21-24 52-43 93-57z" fill="#1c2432"/>
+  <path d="M508 324c53-17 141-21 203-14 36 4 67 16 90 36l17 15-367 8c10-20 29-35 57-45z" fill="#314052"/>
+  <path d="M431 390c51-22 105-34 162-34h72c-54 27-112 38-176 33z" fill="#e23b36"/>
+  <path d="M187 447c71-36 169-52 293-49h282c93 0 185 14 276 43l40 75H159z" fill="url(#body718)"/>
+  <path d="M194 456h225c-17 45-42 67-76 67H145c3-29 19-52 49-67z" fill="#c9d4df"/>
+  <path d="M790 457h216c33 17 53 39 58 67H866c-35 0-60-23-76-67z" fill="#c9d4df"/>
+  <ellipse cx="342" cy="510" rx="78" ry="78" fill="#080b10"/>
+  <ellipse cx="342" cy="510" rx="43" ry="43" fill="#2b3441"/>
+  <ellipse cx="342" cy="510" rx="19" ry="19" fill="#e9eef5"/>
+  <ellipse cx="865" cy="510" rx="78" ry="78" fill="#080b10"/>
+  <ellipse cx="865" cy="510" rx="43" ry="43" fill="#2b3441"/>
+  <ellipse cx="865" cy="510" rx="19" ry="19" fill="#e9eef5"/>
+  <ellipse cx="1001" cy="465" rx="44" ry="16" fill="url(#lamp718)"/>
+  <ellipse cx="238" cy="465" rx="42" ry="13" fill="#f05d4f"/>
+  <path d="M238 437c156-11 331-17 525-17 84 0 161 7 231 21" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="6" stroke-linecap="round"/>
+</svg>

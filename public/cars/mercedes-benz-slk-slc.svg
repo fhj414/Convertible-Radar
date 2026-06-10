@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
+  <title>Mercedes-Benz SLK SLC illustration</title>
+  <defs>
+    <linearGradient id="bgslk" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#1c1016"/>
+      <stop offset=".55" stop-color="#4c1d2f"/>
+      <stop offset="1" stop-color="#090407"/>
+    </linearGradient>
+    <linearGradient id="bodyslk" x1="0" x2="1">
+      <stop offset="0" stop-color="#7f1d1d"/>
+      <stop offset=".5" stop-color="#be123c"/>
+      <stop offset="1" stop-color="#450a0a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bgslk)"/>
+  <path d="M0 510c170-50 323-65 460-45 270 38 490 10 740-83v293H0z" fill="#060306" opacity=".78"/>
+  <path d="M142 480c105-57 241-85 407-85h209c149 0 259 28 330 85l26 54H112z" fill="#12070b"/>
+  <path d="M175 449c101-71 235-107 402-107h136c152 0 274 36 367 107l30 56H147z" fill="url(#bodyslk)"/>
+  <path d="M419 343 557 242h172l163 112 29 36H342c18-18 44-34 77-47z" fill="#d8dee8"/>
+  <path d="M494 336 585 273h123l103 69 24 28H435c12-13 31-24 59-34z" fill="#1f2937"/>
+  <path d="M220 454c139-22 299-33 480-33 151 0 282 12 392 36" fill="none" stroke="#fecdd3" stroke-opacity=".7" stroke-width="8" stroke-linecap="round"/>
+  <path d="M931 459c69 6 121 22 155 48H866c10-24 32-40 65-48z" fill="#fecdd3"/>
+  <path d="M211 464c50-12 104-13 160-3 25 11 42 27 51 48H158c7-21 25-36 53-45z" fill="#fecdd3"/>
+  <circle cx="357" cy="519" r="77" fill="#030712"/>
+  <circle cx="357" cy="519" r="45" fill="#25202a"/>
+  <path d="M357 480v78M318 519h78M330 492l55 55M384 492l-55 55" stroke="#e5e7eb" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="839" cy="519" r="77" fill="#030712"/>
+  <circle cx="839" cy="519" r="45" fill="#25202a"/>
+  <path d="M839 480v78M800 519h78M812 492l55 55M866 492l-55 55" stroke="#e5e7eb" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="602" cy="483" r="30" fill="none" stroke="#f3f4f6" stroke-width="6"/>
+  <path d="M602 453v60M572 483h60" stroke="#f3f4f6" stroke-width="5" stroke-linecap="round"/>
+</svg>

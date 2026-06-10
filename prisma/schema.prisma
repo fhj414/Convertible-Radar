@@ -1,0 +1,121 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model CarModel {
+  id              Int      @id @default(autoincrement())
+  slug            String   @unique
+  brand           String
+  series          String
+  modelName       String
+  bodyType        String
+  roofType        String
+  priceMin        Float
+  priceMax        Float
+  usedPriceMin    Float
+  usedPriceMax    Float
+  engine          String
+  seats           Int
+  power           String
+  imageUrl        String   @default("/hero-convertible.png")
+  intro           String
+  pros            String
+  cons            String
+  commonIssues    String
+  maintenanceCost Float
+  recommendScore  Int
+  suitableFor     String
+  notSuitableFor  String
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@index([brand])
+  @@index([series])
+  @@index([recommendScore])
+}
+
+model CarListing {
+  id               Int      @id @default(autoincrement())
+  title            String
+  brand            String
+  series           String
+  year             Int
+  mileage          Float
+  price            Float
+  city             String
+  source           String
+  sourceUrl        String?
+  emissionStandard String
+  ownerCount       Int
+  accidentText     String
+  description      String
+  riskScore        Int
+  aiSummary        String
+  fetchedAt        DateTime @default(now())
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  @@index([brand])
+  @@index([city])
+  @@index([year])
+  @@index([price])
+  @@index([riskScore])
+}
+
+model PriceSnapshot {
+  id           Int      @id @default(autoincrement())
+  brand        String
+  series       String
+  year         Int
+  avgPrice     Float
+  minPrice     Float
+  maxPrice     Float
+  listingCount Int
+  date         DateTime
+  createdAt    DateTime @default(now())
+
+  @@unique([brand, series, year, date])
+  @@index([brand, series])
+  @@index([date])
+}
+
+model Policy {
+  id        Int      @id @default(autoincrement())
+  city      String
+  title     String
+  content   String
+  source    String
+  updatedAt DateTime @updatedAt
+  createdAt DateTime @default(now())
+
+  @@index([city])
+}
+
+model Article {
+  id        Int      @id @default(autoincrement())
+  title     String
+  slug      String   @unique
+  category  String
+  summary   String
+  content   String
+  tags      String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([category])
+}
+
+model AiReport {
+  id        Int      @id @default(autoincrement())
+  type      String
+  input     String
+  output    String
+  createdAt DateTime @default(now())
+
+  @@index([type])
+}

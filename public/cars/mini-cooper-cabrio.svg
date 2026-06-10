@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
+  <title>MINI Cooper Cabrio illustration</title>
+  <defs>
+    <linearGradient id="bgmini" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#172018"/>
+      <stop offset=".55" stop-color="#31513c"/>
+      <stop offset="1" stop-color="#090d0a"/>
+    </linearGradient>
+    <linearGradient id="bodymini" x1="0" x2="1">
+      <stop offset="0" stop-color="#991b1b"/>
+      <stop offset=".45" stop-color="#ef4444"/>
+      <stop offset="1" stop-color="#7f1d1d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bgmini)"/>
+  <path d="M0 515c175-53 333-69 475-50 238 33 439 15 725-72v282H0z" fill="#050806" opacity=".75"/>
+  <path d="M205 470c66-44 165-69 297-77l186-11c154-9 267 20 340 88l23 65H171z" fill="#10150f"/>
+  <path d="M221 437c76-63 184-94 323-94h177c128 0 233 31 315 94l20 71H183z" fill="url(#bodymini)"/>
+  <path d="M434 326c49-38 117-57 205-57 78 0 143 18 195 53l42 51H370c14-18 35-33 64-47z" fill="#ede6d6"/>
+  <path d="M462 336c41-27 97-40 168-40 69 0 126 12 171 36l26 31H425c7-10 20-19 37-27z" fill="#243041"/>
+  <path d="M384 423h470" stroke="#fff7ed" stroke-width="22" stroke-linecap="round" opacity=".85"/>
+  <path d="M520 412v88M682 406v98" stroke="#7f1d1d" stroke-width="16" stroke-linecap="round" opacity=".65"/>
+  <rect x="245" y="457" width="132" height="47" rx="23.5" fill="#fee2e2"/>
+  <rect x="829" y="457" width="132" height="47" rx="23.5" fill="#fee2e2"/>
+  <circle cx="384" cy="516" r="74" fill="#030712"/>
+  <circle cx="384" cy="516" r="43" fill="#293342"/>
+  <circle cx="384" cy="516" r="18" fill="#f8fafc"/>
+  <circle cx="818" cy="516" r="74" fill="#030712"/>
+  <circle cx="818" cy="516" r="43" fill="#293342"/>
+  <circle cx="818" cy="516" r="18" fill="#f8fafc"/>
+  <circle cx="251" cy="452" r="35" fill="#fde68a"/>
+  <circle cx="957" cy="452" r="24" fill="#fecaca"/>
+  <path d="M300 398c88-16 193-25 315-25 129 0 237 10 324 30" fill="none" stroke="#fff" stroke-opacity=".38" stroke-width="7" stroke-linecap="round"/>
+</svg>
